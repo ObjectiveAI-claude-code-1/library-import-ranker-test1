@@ -1,6 +1,6 @@
 {
   "type": "vector.function",
-  "description": "Rank candidate libraries by overall suitability for a given project context. Evaluates libraries across 8 dimensions (API ergonomics, contextual fit, reliability, maintenance health, documentation, security posture, community strength, and holistic suitability) plus performance and licensing assessments. Returns a probability distribution where higher scores indicate more suitable libraries for the specific project needs.",
+  "description": "Rank candidate libraries by suitability for a given project context. Evaluates libraries across 5 dimensions: contextual fit, reliability, documentation, community strength, and holistic assessment. Returns a probability distribution expressing relative library suitability.",
   "input_schema": {
     "type": "object",
     "description": "Input for ranking candidate libraries by suitability for a project context",
