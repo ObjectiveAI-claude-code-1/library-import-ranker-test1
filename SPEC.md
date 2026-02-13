@@ -1,0 +1,1 @@
+Create a function for ranking which library to import in your code. One input field will be context which is a blob of text including details and possibly code segments. Affix the name with -test1 and make sure all sub-functions also affix their names with -test1. You may use one or two mapped scalar tasks but the majority should all be vector function tasks.

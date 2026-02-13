@@ -1,0 +1,103 @@
+{
+  "type": "vector.function",
+  "description": "Rank candidate libraries by overall suitability for a given project context. Evaluates libraries across 8 dimensions (API ergonomics, contextual fit, reliability, maintenance health, documentation, security posture, community strength, and holistic suitability) plus performance and licensing assessments. Returns a probability distribution where higher scores indicate more suitable libraries for the specific project needs.",
+  "input_schema": {
+    "type": "object",
+    "description": "Input for ranking candidate libraries by suitability for a project context",
+    "properties": {
+      "context": {
+        "type": "string",
+        "description": "A detailed blob of text describing the project context. May include: project description, existing code snippets, technical constraints (runtime environment, performance requirements, bundle size limits), team context (experience level, familiar ecosystems), specific requirements, non-functional requirements (licensing constraints, security compliance, maintenance expectations). This context is passed to all sub-tasks to ensure contextually-aware evaluation."
+      },
+      "items": {
+        "type": "array",
+        "description": "An array of candidate libraries to rank. Each item is a text description of a library. Minimum 2 items required for meaningful comparison.",
+        "minItems": 2,
+        "items": {
+          "type": "string",
+          "description": "A text description of the library (name, purpose, features, API philosophy, trade-offs)"
+        }
+      }
+    },
+    "required": [
+      "context",
+      "items"
+    ]
+  },
+  "input_maps": [
+    {
+      "$starlark": "input['items']"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "vector.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "contextual-fit-ranker-test1",
+      "commit": "52603e19160df0cb49ddc531469adf4f55931bd5",
+      "input": {
+        "$starlark": "{'context': input['context'], 'items': input['items']}"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    },
+    {
+      "type": "vector.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "reliability-maturity-ranker-test1",
+      "commit": "8cb7a41130720ce8a50469548ee7d5357b628cf8",
+      "input": {
+        "$starlark": "{'context': input['context'], 'items': input['items']}"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    },
+    {
+      "type": "vector.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "documentation-learning-ranker-test1",
+      "commit": "d3b4e882d0d5afaf56f9de30605ab9790fc825a0",
+      "input": {
+        "$starlark": "{'context': input['context'], 'items': input['items']}"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    },
+    {
+      "type": "vector.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "community-ecosystem-ranker-test1",
+      "commit": "0d39d39c98bc9be964314f760fdb9702087b8334",
+      "input": {
+        "$starlark": "{'context': input['context'], 'items': input['items']}"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    },
+    {
+      "type": "vector.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "holistic-suitability-ranker-test1",
+      "commit": "7b29cd68b48a477fc395f7ec0685c0f16d98e49e",
+      "input": {
+        "$starlark": "{'context': input['context'], 'items': input['items']}"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    }
+  ],
+  "output_length": {
+    "$starlark": "len(input['items'])"
+  },
+  "input_split": {
+    "$starlark": "[{'context': input['context'], 'items': [item]} for item in input['items']]"
+  },
+  "input_merge": {
+    "$starlark": "{'context': input[0]['context'], 'items': [sub['items'][0] for sub in input]}"
+  }
+}

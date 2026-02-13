@@ -1,0 +1,1038 @@
+[
+  {
+    "value": {
+      "context": "Simple Node.js project",
+      "items": [
+        "Express",
+        "Fastify"
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "contextual-fit-ranker-test1",
+        "commit": "52603e19160df0cb49ddc531469adf4f55931bd5",
+        "input": {
+          "context": "Simple Node.js project",
+          "items": [
+            "Express",
+            "Fastify"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "reliability-maturity-ranker-test1",
+        "commit": "8cb7a41130720ce8a50469548ee7d5357b628cf8",
+        "input": {
+          "context": "Simple Node.js project",
+          "items": [
+            "Express",
+            "Fastify"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "documentation-learning-ranker-test1",
+        "commit": "d3b4e882d0d5afaf56f9de30605ab9790fc825a0",
+        "input": {
+          "context": "Simple Node.js project",
+          "items": [
+            "Express",
+            "Fastify"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "community-ecosystem-ranker-test1",
+        "commit": "0d39d39c98bc9be964314f760fdb9702087b8334",
+        "input": {
+          "context": "Simple Node.js project",
+          "items": [
+            "Express",
+            "Fastify"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "holistic-suitability-ranker-test1",
+        "commit": "7b29cd68b48a477fc395f7ec0685c0f16d98e49e",
+        "input": {
+          "context": "Simple Node.js project",
+          "items": [
+            "Express",
+            "Fastify"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "context": "Performance-critical system",
+      "items": [
+        "lodash",
+        "underscore.js"
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "contextual-fit-ranker-test1",
+        "commit": "52603e19160df0cb49ddc531469adf4f55931bd5",
+        "input": {
+          "context": "Performance-critical system",
+          "items": [
+            "lodash",
+            "underscore.js"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "reliability-maturity-ranker-test1",
+        "commit": "8cb7a41130720ce8a50469548ee7d5357b628cf8",
+        "input": {
+          "context": "Performance-critical system",
+          "items": [
+            "lodash",
+            "underscore.js"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "documentation-learning-ranker-test1",
+        "commit": "d3b4e882d0d5afaf56f9de30605ab9790fc825a0",
+        "input": {
+          "context": "Performance-critical system",
+          "items": [
+            "lodash",
+            "underscore.js"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "community-ecosystem-ranker-test1",
+        "commit": "0d39d39c98bc9be964314f760fdb9702087b8334",
+        "input": {
+          "context": "Performance-critical system",
+          "items": [
+            "lodash",
+            "underscore.js"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "holistic-suitability-ranker-test1",
+        "commit": "7b29cd68b48a477fc395f7ec0685c0f16d98e49e",
+        "input": {
+          "context": "Performance-critical system",
+          "items": [
+            "lodash",
+            "underscore.js"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "context": "Healthcare HIPAA compliance",
+      "items": [
+        "bcrypt",
+        "crypto-js"
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "contextual-fit-ranker-test1",
+        "commit": "52603e19160df0cb49ddc531469adf4f55931bd5",
+        "input": {
+          "context": "Healthcare HIPAA compliance",
+          "items": [
+            "bcrypt",
+            "crypto-js"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "reliability-maturity-ranker-test1",
+        "commit": "8cb7a41130720ce8a50469548ee7d5357b628cf8",
+        "input": {
+          "context": "Healthcare HIPAA compliance",
+          "items": [
+            "bcrypt",
+            "crypto-js"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "documentation-learning-ranker-test1",
+        "commit": "d3b4e882d0d5afaf56f9de30605ab9790fc825a0",
+        "input": {
+          "context": "Healthcare HIPAA compliance",
+          "items": [
+            "bcrypt",
+            "crypto-js"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "community-ecosystem-ranker-test1",
+        "commit": "0d39d39c98bc9be964314f760fdb9702087b8334",
+        "input": {
+          "context": "Healthcare HIPAA compliance",
+          "items": [
+            "bcrypt",
+            "crypto-js"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "holistic-suitability-ranker-test1",
+        "commit": "7b29cd68b48a477fc395f7ec0685c0f16d98e49e",
+        "input": {
+          "context": "Healthcare HIPAA compliance",
+          "items": [
+            "bcrypt",
+            "crypto-js"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "context": "React component library",
+      "items": [
+        "Material-UI",
+        "Chakra UI"
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "contextual-fit-ranker-test1",
+        "commit": "52603e19160df0cb49ddc531469adf4f55931bd5",
+        "input": {
+          "context": "React component library",
+          "items": [
+            "Material-UI",
+            "Chakra UI"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "reliability-maturity-ranker-test1",
+        "commit": "8cb7a41130720ce8a50469548ee7d5357b628cf8",
+        "input": {
+          "context": "React component library",
+          "items": [
+            "Material-UI",
+            "Chakra UI"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "documentation-learning-ranker-test1",
+        "commit": "d3b4e882d0d5afaf56f9de30605ab9790fc825a0",
+        "input": {
+          "context": "React component library",
+          "items": [
+            "Material-UI",
+            "Chakra UI"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "community-ecosystem-ranker-test1",
+        "commit": "0d39d39c98bc9be964314f760fdb9702087b8334",
+        "input": {
+          "context": "React component library",
+          "items": [
+            "Material-UI",
+            "Chakra UI"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "holistic-suitability-ranker-test1",
+        "commit": "7b29cd68b48a477fc395f7ec0685c0f16d98e49e",
+        "input": {
+          "context": "React component library",
+          "items": [
+            "Material-UI",
+            "Chakra UI"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "context": "Startup MVP",
+      "items": [
+        "Next.js",
+        "Remix"
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "contextual-fit-ranker-test1",
+        "commit": "52603e19160df0cb49ddc531469adf4f55931bd5",
+        "input": {
+          "context": "Startup MVP",
+          "items": [
+            "Next.js",
+            "Remix"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "reliability-maturity-ranker-test1",
+        "commit": "8cb7a41130720ce8a50469548ee7d5357b628cf8",
+        "input": {
+          "context": "Startup MVP",
+          "items": [
+            "Next.js",
+            "Remix"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "documentation-learning-ranker-test1",
+        "commit": "d3b4e882d0d5afaf56f9de30605ab9790fc825a0",
+        "input": {
+          "context": "Startup MVP",
+          "items": [
+            "Next.js",
+            "Remix"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "community-ecosystem-ranker-test1",
+        "commit": "0d39d39c98bc9be964314f760fdb9702087b8334",
+        "input": {
+          "context": "Startup MVP",
+          "items": [
+            "Next.js",
+            "Remix"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "holistic-suitability-ranker-test1",
+        "commit": "7b29cd68b48a477fc395f7ec0685c0f16d98e49e",
+        "input": {
+          "context": "Startup MVP",
+          "items": [
+            "Next.js",
+            "Remix"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "context": "Mobile app development",
+      "items": [
+        "React Native",
+        "Cordova"
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "contextual-fit-ranker-test1",
+        "commit": "52603e19160df0cb49ddc531469adf4f55931bd5",
+        "input": {
+          "context": "Mobile app development",
+          "items": [
+            "React Native",
+            "Cordova"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "reliability-maturity-ranker-test1",
+        "commit": "8cb7a41130720ce8a50469548ee7d5357b628cf8",
+        "input": {
+          "context": "Mobile app development",
+          "items": [
+            "React Native",
+            "Cordova"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "documentation-learning-ranker-test1",
+        "commit": "d3b4e882d0d5afaf56f9de30605ab9790fc825a0",
+        "input": {
+          "context": "Mobile app development",
+          "items": [
+            "React Native",
+            "Cordova"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "community-ecosystem-ranker-test1",
+        "commit": "0d39d39c98bc9be964314f760fdb9702087b8334",
+        "input": {
+          "context": "Mobile app development",
+          "items": [
+            "React Native",
+            "Cordova"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "holistic-suitability-ranker-test1",
+        "commit": "7b29cd68b48a477fc395f7ec0685c0f16d98e49e",
+        "input": {
+          "context": "Mobile app development",
+          "items": [
+            "React Native",
+            "Cordova"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "context": "CLI tool development",
+      "items": [
+        "yargs",
+        "commander"
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "contextual-fit-ranker-test1",
+        "commit": "52603e19160df0cb49ddc531469adf4f55931bd5",
+        "input": {
+          "context": "CLI tool development",
+          "items": [
+            "yargs",
+            "commander"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "reliability-maturity-ranker-test1",
+        "commit": "8cb7a41130720ce8a50469548ee7d5357b628cf8",
+        "input": {
+          "context": "CLI tool development",
+          "items": [
+            "yargs",
+            "commander"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "documentation-learning-ranker-test1",
+        "commit": "d3b4e882d0d5afaf56f9de30605ab9790fc825a0",
+        "input": {
+          "context": "CLI tool development",
+          "items": [
+            "yargs",
+            "commander"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "community-ecosystem-ranker-test1",
+        "commit": "0d39d39c98bc9be964314f760fdb9702087b8334",
+        "input": {
+          "context": "CLI tool development",
+          "items": [
+            "yargs",
+            "commander"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "holistic-suitability-ranker-test1",
+        "commit": "7b29cd68b48a477fc395f7ec0685c0f16d98e49e",
+        "input": {
+          "context": "CLI tool development",
+          "items": [
+            "yargs",
+            "commander"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "context": "Real-time collaboration",
+      "items": [
+        "Yjs",
+        "Automerge"
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "contextual-fit-ranker-test1",
+        "commit": "52603e19160df0cb49ddc531469adf4f55931bd5",
+        "input": {
+          "context": "Real-time collaboration",
+          "items": [
+            "Yjs",
+            "Automerge"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "reliability-maturity-ranker-test1",
+        "commit": "8cb7a41130720ce8a50469548ee7d5357b628cf8",
+        "input": {
+          "context": "Real-time collaboration",
+          "items": [
+            "Yjs",
+            "Automerge"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "documentation-learning-ranker-test1",
+        "commit": "d3b4e882d0d5afaf56f9de30605ab9790fc825a0",
+        "input": {
+          "context": "Real-time collaboration",
+          "items": [
+            "Yjs",
+            "Automerge"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "community-ecosystem-ranker-test1",
+        "commit": "0d39d39c98bc9be964314f760fdb9702087b8334",
+        "input": {
+          "context": "Real-time collaboration",
+          "items": [
+            "Yjs",
+            "Automerge"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "holistic-suitability-ranker-test1",
+        "commit": "7b29cd68b48a477fc395f7ec0685c0f16d98e49e",
+        "input": {
+          "context": "Real-time collaboration",
+          "items": [
+            "Yjs",
+            "Automerge"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "context": "Enterprise banking",
+      "items": [
+        "Apache Kafka",
+        "RabbitMQ"
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "contextual-fit-ranker-test1",
+        "commit": "52603e19160df0cb49ddc531469adf4f55931bd5",
+        "input": {
+          "context": "Enterprise banking",
+          "items": [
+            "Apache Kafka",
+            "RabbitMQ"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "reliability-maturity-ranker-test1",
+        "commit": "8cb7a41130720ce8a50469548ee7d5357b628cf8",
+        "input": {
+          "context": "Enterprise banking",
+          "items": [
+            "Apache Kafka",
+            "RabbitMQ"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "documentation-learning-ranker-test1",
+        "commit": "d3b4e882d0d5afaf56f9de30605ab9790fc825a0",
+        "input": {
+          "context": "Enterprise banking",
+          "items": [
+            "Apache Kafka",
+            "RabbitMQ"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "community-ecosystem-ranker-test1",
+        "commit": "0d39d39c98bc9be964314f760fdb9702087b8334",
+        "input": {
+          "context": "Enterprise banking",
+          "items": [
+            "Apache Kafka",
+            "RabbitMQ"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "holistic-suitability-ranker-test1",
+        "commit": "7b29cd68b48a477fc395f7ec0685c0f16d98e49e",
+        "input": {
+          "context": "Enterprise banking",
+          "items": [
+            "Apache Kafka",
+            "RabbitMQ"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "context": "React state management",
+      "items": [
+        "Redux",
+        "Zustand",
+        "Jotai"
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "contextual-fit-ranker-test1",
+        "commit": "52603e19160df0cb49ddc531469adf4f55931bd5",
+        "input": {
+          "context": "React state management",
+          "items": [
+            "Redux",
+            "Zustand",
+            "Jotai"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "reliability-maturity-ranker-test1",
+        "commit": "8cb7a41130720ce8a50469548ee7d5357b628cf8",
+        "input": {
+          "context": "React state management",
+          "items": [
+            "Redux",
+            "Zustand",
+            "Jotai"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "documentation-learning-ranker-test1",
+        "commit": "d3b4e882d0d5afaf56f9de30605ab9790fc825a0",
+        "input": {
+          "context": "React state management",
+          "items": [
+            "Redux",
+            "Zustand",
+            "Jotai"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "community-ecosystem-ranker-test1",
+        "commit": "0d39d39c98bc9be964314f760fdb9702087b8334",
+        "input": {
+          "context": "React state management",
+          "items": [
+            "Redux",
+            "Zustand",
+            "Jotai"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "holistic-suitability-ranker-test1",
+        "commit": "7b29cd68b48a477fc395f7ec0685c0f16d98e49e",
+        "input": {
+          "context": "React state management",
+          "items": [
+            "Redux",
+            "Zustand",
+            "Jotai"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 3
+  },
+  {
+    "value": {
+      "context": "Multiple React options",
+      "items": [
+        "Material-UI",
+        "Chakra UI",
+        "Ant Design",
+        "shadcn/ui",
+        "Tailwind"
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "contextual-fit-ranker-test1",
+        "commit": "52603e19160df0cb49ddc531469adf4f55931bd5",
+        "input": {
+          "context": "Multiple React options",
+          "items": [
+            "Material-UI",
+            "Chakra UI",
+            "Ant Design",
+            "shadcn/ui",
+            "Tailwind"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "reliability-maturity-ranker-test1",
+        "commit": "8cb7a41130720ce8a50469548ee7d5357b628cf8",
+        "input": {
+          "context": "Multiple React options",
+          "items": [
+            "Material-UI",
+            "Chakra UI",
+            "Ant Design",
+            "shadcn/ui",
+            "Tailwind"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "documentation-learning-ranker-test1",
+        "commit": "d3b4e882d0d5afaf56f9de30605ab9790fc825a0",
+        "input": {
+          "context": "Multiple React options",
+          "items": [
+            "Material-UI",
+            "Chakra UI",
+            "Ant Design",
+            "shadcn/ui",
+            "Tailwind"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "community-ecosystem-ranker-test1",
+        "commit": "0d39d39c98bc9be964314f760fdb9702087b8334",
+        "input": {
+          "context": "Multiple React options",
+          "items": [
+            "Material-UI",
+            "Chakra UI",
+            "Ant Design",
+            "shadcn/ui",
+            "Tailwind"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "holistic-suitability-ranker-test1",
+        "commit": "7b29cd68b48a477fc395f7ec0685c0f16d98e49e",
+        "input": {
+          "context": "Multiple React options",
+          "items": [
+            "Material-UI",
+            "Chakra UI",
+            "Ant Design",
+            "shadcn/ui",
+            "Tailwind"
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 5
+  }
+]

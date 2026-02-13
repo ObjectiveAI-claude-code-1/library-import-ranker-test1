@@ -1,0 +1,37 @@
+{
+  "description": "Default profile",
+  "tasks": [
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "contextual-fit-ranker-test1",
+      "commit": "52603e19160df0cb49ddc531469adf4f55931bd5"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "reliability-maturity-ranker-test1",
+      "commit": "8cb7a41130720ce8a50469548ee7d5357b628cf8"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "documentation-learning-ranker-test1",
+      "commit": "d3b4e882d0d5afaf56f9de30605ab9790fc825a0"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "community-ecosystem-ranker-test1",
+      "commit": "0d39d39c98bc9be964314f760fdb9702087b8334"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "holistic-suitability-ranker-test1",
+      "commit": "7b29cd68b48a477fc395f7ec0685c0f16d98e49e"
+    }
+  ],
+  "profile": [
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2
+  ]
+}
